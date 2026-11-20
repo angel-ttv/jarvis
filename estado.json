@@ -1,0 +1,39 @@
+{
+  "sistema": "E.D.I.T.H.",
+  "version": "1.0.0",
+  "creado": "2026-11-20T03:00:00+00:00",
+  "ultima_actualizacion": "2026-11-20T03:00:00+00:00",
+  "modo_operacion": "sandbox_estricto",
+  "nucleo": {
+    "motor": "ollama",
+    "modelo_base": "qwen3.5:9b"
+  },
+  "modulos_editables": ["modulos/precios.py"],
+  "evolucion": {
+    "generacion_actual": 0,
+    "mutaciones_propuestas": 0,
+    "mutaciones_aceptadas": 0,
+    "mutaciones_rechazadas": 0,
+    "tasa_exito": 0,
+    "criterio_aceptacion": "todas las pruebas pasan + aprobación de Ángel",
+    "historial": []
+  },
+  "autocritica": {
+    "ultima_ejecucion": null,
+    "pruebas_totales": 0,
+    "pruebas_pasadas": 0,
+    "pruebas_fallidas": 0,
+    "todas_pasaron": true
+  },
+  "memoria": {
+    "ultimo_respaldo": null,
+    "checksum_respaldo_sha256": null
+  },
+  "seguridad": {
+    "requiere_aprobacion_humana": true,
+    "puede_modificar_nucleo": false,
+    "puede_leer_credenciales": false,
+    "respaldo_antes_de_mutar": true,
+    "archivos_protegidos": ["validador.py", "evolucion.py", "tests/"]
+  }
+}
